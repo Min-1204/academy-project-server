@@ -71,7 +71,8 @@ public class SecurityConfig {
         configuration.setAllowedOrigins(List.of("http://localhost:5173",
                 "https://academy-project-react.vercel.app",
                 "https://moonlight-village.store",
-                "https://api.moonlight-village.store"
+                "https://api.moonlight-village.store",
+                "https://www.moonlight-village.store"
                 ));
 //        configuration.setAllowedHeaders(List.of("Authorization", "Content-Type", "Accept"));
         configuration.setAllowedHeaders(List.of("*")); // 수정 BY 병국
