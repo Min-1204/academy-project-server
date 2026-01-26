@@ -60,6 +60,7 @@ public class SecurityConfig {
                 .authorizeHttpRequests(auth -> auth
                         .requestMatchers("/api/user/refresh","api/user/login","api/user/signup","api/user/check-loginId").permitAll()
                         .requestMatchers("/api/auth").permitAll()
+                        .requestMatchers("/api/admin/posts/list").permitAll()
 
                         .requestMatchers("/api/products/**").permitAll()
                         .requestMatchers("/api/product/**").permitAll()
