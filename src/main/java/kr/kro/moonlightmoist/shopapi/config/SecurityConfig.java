@@ -58,7 +58,7 @@ public class SecurityConfig {
 
                 // 어떤 요청을 허용하고, 막을지를 설정하는 메서드
                 .authorizeHttpRequests(auth -> auth
-                        .requestMatchers("/api/user/refresh","api/user/login","api/user/signup").permitAll()
+                        .requestMatchers("/api/user/refresh","api/user/login","api/user/signup","api/user/check-loginId").permitAll()
                         .requestMatchers("/api/auth").permitAll()
 
                         .requestMatchers("/api/products/**").permitAll()
